@@ -1,0 +1,6 @@
+streamlit
+pandas
+geopandas
+shapely>=2.0
+joblib
+numpy

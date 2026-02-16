@@ -17,9 +17,9 @@ from joblib import Parallel, delayed
 st.set_page_config(page_title="High-Performance GPS Dashboard", layout="wide", page_icon="🚀")
 
 # Default Paths
-DEFAULT_ROADS_PATH = "../map/IITB_Auto_POV_Shapefile.gpkg"
+DEFAULT_ROADS_PATH = "./map/IITB_Auto_POV_Shapefile.gpkg"
 DEFAULT_ID_MAP_PATH = "0_ID_name.csv"
-WEIGHTS_FILENAME = "../road_weights.json"
+WEIGHTS_FILENAME = "road_weights.json"
 
 # Matching Constants
 EPSG_METRIC = 32643
